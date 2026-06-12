@@ -1,0 +1,12 @@
+obj/
+ipkg-*18*/
+.source_dir
+.quilt_checked
+.prepared
+.configured_
+.built
+*.o
+*.so
+getprop
+setprop
+delprop
